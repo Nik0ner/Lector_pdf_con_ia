@@ -1,0 +1,2 @@
+# Lector de PDF con Inteligencia Artificial
+Este proyecto es un bot de automatización en Python que lee archivos PDF locales, extrae su texto mediante `pdfplumber` y utiliza la API de Gemini para analizar y clasificar su contenido de forma automática.
